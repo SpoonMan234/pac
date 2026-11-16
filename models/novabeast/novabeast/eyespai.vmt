@@ -1,0 +1,26 @@
+VertexLitGeneric
+{
+	$basetexture "models/novabeast/eyes_PAI"
+	$surfaceprop Flesh
+
+	$envmap "env_cubemap"
+	$envmapmask "models/novabeast/eyes_spec"
+	$envmaptint "[0.24 0.24 0.24]"
+
+	"$blendtintbybasealpha" "1"
+Proxies
+	{
+		PlayerColor
+		{
+			resultVar	$color2
+			default		0.2 0.4 0.7
+		}
+		Clamp
+		{
+			min 0
+			max 1
+			srcVar1 "$color2"
+			resultVar "$color2"
+		}
+	}
+}

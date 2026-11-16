@@ -1,0 +1,13 @@
+VertexLitGeneric
+{
+	$basetexture "models/novabeast/body_diff"
+	$surfaceprop Flesh
+
+	$bumpmap "models/novabeast/Normal"
+	$phong 1
+	$phongfresnelranges "[0.2 0.75 1]"
+	$phongexponent 2
+	$phongboost 1
+	$phongexponenttexture "color/white"
+	$phongalbedotint "1"
+}

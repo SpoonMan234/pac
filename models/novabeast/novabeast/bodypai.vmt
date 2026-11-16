@@ -1,0 +1,30 @@
+VertexLitGeneric
+{
+	$basetexture "models/novabeast/body_PAI"
+	$surfaceprop Flesh
+
+	$bumpmap "models/novabeast/Normal"
+	$phong 1
+	$phongfresnelranges "[0.1 0.5 1]"
+	$phongexponent 2
+	$phongboost 1
+	$phongexponenttexture "color/white"
+	$phongalbedotint "1"
+
+	"$blendtintbybasealpha" "1"
+Proxies
+	{
+		PlayerColor
+		{
+			resultVar	$color2
+			default		0.2 0.4 0.7
+		}
+		Clamp
+		{
+			min 0
+			max 1
+			srcVar1 "$color2"
+			resultVar "$color2"
+		}
+	}
+}
